@@ -154,3 +154,14 @@ html,body{overflow-x:clip}
   .js-reveal .reveal{opacity:1;transform:none;transition:none}
   .intro-on .hero > :not(.dial){opacity:1;transform:none}
 }
+
+/* data licensing (2026-12-01) */
+.card .tag{margin:0 0 6px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.card .pair{margin-top:12px;font-size:13px;letter-spacing:.04em;color:var(--accent)}
+#data .btns,#buy .btns{margin-top:24px}
+.table-wrap{overflow-x:auto;margin-top:20px}
+table.price{width:100%;border-collapse:collapse;font-size:15.5px}
+.price th{text-align:left;font-weight:500;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);padding:0 12px 10px 0;border-bottom:1px solid var(--ink-2)}
+.price td{padding:14px 12px 14px 0;border-bottom:1px solid var(--rule);color:var(--ink-2);vertical-align:top}
+.price td:nth-child(2){color:var(--ink);font-weight:500;white-space:nowrap}
+@media (max-width:600px){table.price{font-size:14px}.price td:nth-child(2){white-space:normal}}
